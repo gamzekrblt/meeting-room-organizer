@@ -1,0 +1,9 @@
+<resources>
+    <color name="primaryColor">#FFA000</color> <!-- Turuncu -->
+    <color name="primaryDark">#FF6F00</color>  <!-- Koyu Turuncu -->
+    <color name="accentColor">#FFD740</color>  <!-- Sarı -->
+    <color name="backgroundLight">#FFF8E1</color> <!-- Çok açık sarı -->
+    <color name="textDark">#212121</color>
+    <color name="textLight">#757575</color>
+    <color name="white">#FFFFFF</color>
+</resources>
